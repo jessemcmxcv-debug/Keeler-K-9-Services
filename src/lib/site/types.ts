@@ -92,6 +92,7 @@ export type SiteCopy = {
   donationTitle: string;
   donationBody: string;
   donationUrl: string;
+  donationInteracEmail: string;
   footerLine: string;
   galleryIntro: string;
   packIntro: string;
