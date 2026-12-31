@@ -44,6 +44,7 @@ export const defaultCopy: SiteCopy = {
   donationBody:
     "Your donation helps provide veterinary care and support for dogs being helped by Keeler K9 Services. Keeler K9 Services is not advertising charitable tax receipts.",
   donationUrl: "",
+    donationInteracEmail: "",
   footerLine: "Protecting dogs when life gets hard.",
   galleryIntro:
     "These are dogs who have been part of Keeler K9 Services. A dog who currently needs a home is marked Looking for placement. The others are part of our story — they are not all in care today.",
